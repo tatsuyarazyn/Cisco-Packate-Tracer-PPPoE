@@ -12,7 +12,7 @@ Mencakup:
 
 ## 🏗️ Network Topology
 
-![Topology](topology.png)
+![Topology](Topology.png)
 
 ### Struktur:
 - **Core Network (Hijau)**  
